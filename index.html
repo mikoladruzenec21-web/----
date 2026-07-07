@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Egoista — сучасний ресторан італійської кухні у Рівному. Піца, паста, вино, тераса та затишна атмосфера.">
+    <title>Egoista — ресторан-піцерія у Рівному</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="site-header" id="header">
+        <a href="#home" class="logo" aria-label="Egoista головна">
+            <span class="logo-mark">E</span>
+            <span>
+                <strong>Egoista</strong>
+                <small>ristorante italiano</small>
+            </span>
+        </a>
+
+        <nav class="nav" id="nav">
+            <a href="#about">Про ресторан</a>
+            <a href="#menu">Меню</a>
+            <a href="#gallery">Галерея</a>
+            <a href="#reviews">Відгуки</a>
+            <a href="#contacts">Контакти</a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="phone-link" href="tel:+380503721414"><i class="fa-solid fa-phone"></i> +38 050 372 14 14</a>
+            <a class="btn btn-small" href="#booking">Забронювати</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section" id="home">
+            <div class="hero-noise" aria-hidden="true"></div>
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <span class="eyebrow"><i class="fa-solid fa-fire-flame-curved"></i> Італійський ресторан-піцерія • Рівне</span>
+                    <h1>Egoista — маленька Італія в центрі Рівного</h1>
+                    <p>
+                        Сучасний простір із зеленими акцентами, цеглою, деревом, терасою та стравами,
+                        які хочеться смакувати без поспіху: піца, паста, морепродукти, десерти й вино.
+                    </p>
+                    <div class="hero-buttons">
+                        <a class="btn" href="#menu">Дивитись меню</a>
+                        <a class="btn btn-ghost" href="#contacts">Як нас знайти</a>
+                    </div>
+                    <div class="hero-stats" aria-label="Коротка інформація">
+                        <div>
+                            <strong>4.4</strong>
+                            <span>оцінка Google</span>
+                        </div>
+                        <div>
+                            <strong>77+</strong>
+                            <span>фото закладу</span>
+                        </div>
+                        <div>
+                            <strong>11:00</strong>
+                            <span>щоденне відкриття</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal delay-1" aria-label="Атмосфера ресторану Egoista">
+                    <div class="hero-card hero-card-main">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=1200&q=85" alt="Сучасний ресторанний інтер'єр із баром і рослинами">
+                        <div class="image-badge">modern interior</div>
+                    </div>
+                    <div class="hero-card hero-card-small top">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85" alt="Піца в італійському стилі">
+                    </div>
+                    <div class="hero-card hero-card-small bottom">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Паста з зеленню і сиром">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section intro-strip" aria-label="Переваги Egoista">
+            <div class="container strip-grid">
+                <div class="strip-item reveal">
+                    <i class="fa-solid fa-pizza-slice"></i>
+                    <span>Неаполітанська піца</span>
+                </div>
+                <div class="strip-item reveal delay-1">
+                    <i class="fa-solid fa-wine-glass"></i>
+                    <span>Вино Старого світу</span>
+                </div>
+                <div class="strip-item reveal delay-2">
+                    <i class="fa-solid fa-leaf"></i>
+                    <span>Зелений modern interior</span>
+                </div>
+                <div class="strip-item reveal delay-3">
+                    <i class="fa-solid fa-chair"></i>
+                    <span>Тераса та два поверхи</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="container about-grid">
+                <div class="about-images reveal">
+                    <img class="about-img large" src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1200&q=85" alt="Затишний зал ресторану">
+                    <img class="about-img small" src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=700&q=85" alt="Барна зона ресторану">
+                    <div class="about-floating-card">
+                        <strong>Old Italy mood</strong>
+                        <span>цегла • дерево • зелень • тепле світло</span>
+                    </div>
+                </div>
+
+                <div class="section-text reveal delay-1">
+                    <span class="eyebrow">Про ресторан</span>
+                    <h2>Місце, куди приходять за смаком і атмосферою</h2>
+                    <p>
+                        Концепція Egoista побудована навколо італійської кухні, затишку та відчуття втечі від міського шуму.
+                        За фото й відгуками виділяються теплий дерев'яний стиль, зелень, цегляні фактури, барна зона,
+                        тераса, сучасна подача на синьо-білих тарілках та акцент на піці й пасті.
+                    </p>
+                    <div class="about-list">
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Піца, паста, салати, гриль, морепродукти та десерти.</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Формат для вечері, побачення, дня народження або зустрічі з друзями.</span>
+                        </div>
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Адреса: вул. Гетьмана Мазепи, 3, Рівне.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section menu-section" id="menu">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Меню</span>
+                    <h2>Італійські позиції, які хочеться замовити першими</h2>
+                    <p>Картки нижче зібрані у стилі реального меню Egoista: піца, паста, салати, десерти та авторські страви.</p>
+                </div>
+
+                <div class="menu-filters reveal delay-1" id="menuFilters" aria-label="Фільтри меню"></div>
+                <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="section chef-section">
+            <div class="container chef-card reveal">
+                <div>
+                    <span class="eyebrow">Chef note</span>
+                    <h2>Тісто, паста, соуси — усе про простий і чесний смак</h2>
+                </div>
+                <p>
+                    Ми залишили в дизайні сайту тепле світло, глибокий зелений колір, відтінки дерева й теракоти —
+                    саме така палітра найкраще передає атмосферу італійського ресторану з фото Egoista.
+                </p>
+            </div>
+        </section>
+
+        <section class="section gallery-section" id="gallery">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <span class="eyebrow">Галерея</span>
+                    <h2>Атмосфера: зелень, цегла, піца, паста і вечірнє світло</h2>
+                    <p>Фотоблок зроблено як moodboard. За потреби просто заміни URL зображень у <code>data.js</code> на реальні фото ресторану.</p>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid"></div>
+            </div>
+        </section>
+
+        <section class="section reviews-section" id="reviews">
+            <div class="container reviews-grid">
+                <div class="section-text reveal">
+                    <span class="eyebrow">Відгуки</span>
+                    <h2>Що найчастіше відзначають гості</h2>
+                    <p>
+                        У відгуках повторюються три сильні сторони: смачна італійська кухня, стильний інтер'єр
+                        та дружній сервіс. Це стало основою для структури й настрою сайту.
+                    </p>
+                    <div class="review-controls">
+                        <button class="circle-btn" id="prevReview" aria-label="Попередній відгук"><i class="fa-solid fa-arrow-left"></i></button>
+                        <button class="circle-btn" id="nextReview" aria-label="Наступний відгук"><i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+
+                <div class="review-card reveal delay-1" id="reviewCard"></div>
+            </div>
+        </section>
+
+        <section class="section booking-section" id="booking">
+            <div class="container booking-grid">
+                <div class="booking-info reveal">
+                    <span class="eyebrow">Бронювання</span>
+                    <h2>Забронюй стіл для вечері, зустрічі або свята</h2>
+                    <p>
+                        Форма демонстраційна: вона перевіряє поля на сайті й показує повідомлення. Для реального проєкту
+                        її можна підключити до Telegram Bot, email або CRM.
+                    </p>
+                    <div class="contact-mini">
+                        <a href="tel:+380503721414"><i class="fa-solid fa-phone"></i> +38 050 372 14 14</a>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Egoista,%20Hetmana%20Mazepy%203,%20Rivne" target="_blank" rel="noreferrer"><i class="fa-solid fa-location-dot"></i> Побудувати маршрут</a>
+                    </div>
+                </div>
+
+                <form class="booking-form reveal delay-1" id="bookingForm" novalidate>
+                    <div class="form-row">
+                        <label>
+                            Ім'я
+                            <input type="text" name="name" placeholder="Наприклад, Андрій" required minlength="2">
+                        </label>
+                        <label>
+                            Телефон
+                            <input type="tel" name="phone" placeholder="+380..." required>
+                        </label>
+                    </div>
+                    <div class="form-row">
+                        <label>
+                            Дата
+                            <input type="date" name="date" required>
+                        </label>
+                        <label>
+                            Час
+                            <input type="time" name="time" required>
+                        </label>
+                    </div>
+                    <div class="form-row">
+                        <label>
+                            Гостей
+                            <select name="guests" required>
+                                <option value="">Оберіть</option>
+                                <option>2 гості</option>
+                                <option>3–4 гості</option>
+                                <option>5–8 гостей</option>
+                                <option>Свято / компанія</option>
+                            </select>
+                        </label>
+                        <label>
+                            Привід
+                            <select name="occasion">
+                                <option>Вечеря</option>
+                                <option>День народження</option>
+                                <option>Побачення</option>
+                                <option>Ділова зустріч</option>
+                            </select>
+                        </label>
+                    </div>
+                    <label>
+                        Коментар
+                        <textarea name="comment" rows="4" placeholder="Наприклад: хочу столик біля вікна або на терасі"></textarea>
+                    </label>
+                    <button class="btn full" type="submit">Надіслати заявку</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="section contacts-section" id="contacts">
+            <div class="container contacts-grid">
+                <div class="contact-card reveal">
+                    <span class="eyebrow">Контакти</span>
+                    <h2>Знайди Egoista у центрі Рівного</h2>
+                    <ul class="contact-list">
+                        <li><i class="fa-solid fa-location-dot"></i><span>вулиця Гетьмана Мазепи, 3, Рівне, Рівненська область, 33017</span></li>
+                        <li><i class="fa-solid fa-phone"></i><a href="tel:+380503721414">+38 (050) 372-14-14</a></li>
+                        <li><i class="fa-solid fa-clock"></i><span>Пн–Нд: 11:00–23:00</span></li>
+                        <li><i class="fa-brands fa-instagram"></i><a href="https://www.instagram.com/egoistarivne/" target="_blank" rel="noreferrer">@egoistarivne</a></li>
+                    </ul>
+                    <div class="contact-actions">
+                        <a class="btn" href="tel:+380503721414">Подзвонити</a>
+                        <a class="btn btn-ghost dark" href="https://www.google.com/maps/search/?api=1&query=Egoista,%20Hetmana%20Mazepy%203,%20Rivne" target="_blank" rel="noreferrer">Маршрут</a>
+                    </div>
+                </div>
+                <div class="map-card reveal delay-1">
+                    <iframe
+                        title="Egoista на карті"
+                        loading="lazy"
+                        src="https://www.google.com/maps?q=Egoista,%20Hetmana%20Mazepy%203,%20Rivne&output=embed">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-mark">E</span>
+                    <span><strong>Egoista</strong><small>restaurant concept</small></span>
+                </a>
+                <p>Демонстраційний сучасний сайт для ресторану Egoista на HTML, CSS та JavaScript.</p>
+            </div>
+            <div>
+                <h3>Навігація</h3>
+                <a href="#about">Про ресторан</a>
+                <a href="#menu">Меню</a>
+                <a href="#gallery">Галерея</a>
+                <a href="#booking">Бронювання</a>
+            </div>
+            <div>
+                <h3>Години роботи</h3>
+                <p>Щодня<br>11:00 — 23:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> Egoista concept site</span>
+            <span>Made with HTML • CSS • JS</span>
+        </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Повернутися вгору"><i class="fa-solid fa-chevron-up"></i></button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <div class="modal" id="galleryModal" aria-hidden="true">
+        <button class="modal-close" id="modalClose" aria-label="Закрити"><i class="fa-solid fa-xmark"></i></button>
+        <img id="modalImage" src="" alt="Зображення з галереї">
+        <p id="modalCaption"></p>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+Q
